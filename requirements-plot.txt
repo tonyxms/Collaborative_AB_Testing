@@ -1,0 +1,4 @@
+# Versions used to validate the Python figures.
+numpy==2.4.2
+pandas==3.0.1
+matplotlib==3.10.8

@@ -1,0 +1,7 @@
+# Recorded computation environment; solver licenses must be obtained separately.
+-r requirements-plot.txt
+scipy==1.17.0
+cvxpy==1.7.5
+mosek==11.1.7
+gurobipy==13.0.3
+pyDOE2==1.3.0
