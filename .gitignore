@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.venv/
+.Rhistory
+.RData
+Rplots.pdf
+.cache/
+output/
+private_inputs/
+solver_runtime/
+*.lic

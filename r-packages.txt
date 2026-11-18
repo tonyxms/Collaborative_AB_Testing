@@ -1,9 +1,8 @@
-# R 4.5.3 was used for the local validation. These are recorded versions,
-# not a package installer. Plotting requires the first five packages;
+# Package versions used with R 4.5.3.
+# Plotting requires the first four packages;
 # response analysis additionally requires lme4 and its dependencies.
 dplyr 1.1.4
 readr 2.2.0
 ggplot2 3.5.2
 gridExtra 2.3
-jsonlite 2.0.0
 lme4 1.1.37
